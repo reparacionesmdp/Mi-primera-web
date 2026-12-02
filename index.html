@@ -1,478 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B8C6TK0ZQX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-B8C6TK0ZQX');
-    </script>
+<meta charset="utf-8">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B8C6TK0ZQX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B8C6TK0ZQX');
+</script>
+<meta property="og:title" content="Martín Pulcini Reparaciones">
+<meta property="og:description" content="Servicio técnico de microondas, hornos eléctricos y equipos de audio en Mar del Plata. Diagnóstico sin cargo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.reparacionesmdp.com.ar">
+<meta property="og:image" content="https://www.reparacionesmdp.com.ar/imagen/og-image.jpg">
+<link rel="icon" href="imagen/logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicio Técnico Mar del Plata | Martín Pulcini Reparaciones</title>
+<meta name="description" content="Reparación de microondas, hornos eléctricos, equipos de audio y electrodomésticos en Mar del Plata. Más de 15 años. Diagnóstico sin cargo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Red+Hat+Display:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* D · Mezcla A + C.
+   De A: barra superior con links, hero en dos columnas con CTA claro, franja de beneficios,
+         servicios con íconos, 3 pasos, cierre con teléfono grande.
+   De C: fondo de placa, línea de señal, etiquetas mono, LEDs.
+   Martín no aparece de frente: el protagonista es el logo y, como única foto, las manos trabajando. */
+:root{--bg:#0b0f0d;--placa:#0f1a14;--pista:#1d3a26;--card:#121815;--verde:#86c232;--led:#b6f35a;--ambar:#f0b429;--texto:#e9efe9;--gris:#93a59a}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--texto);font:17px/1.6 "Red Hat Display",sans-serif}
+a{color:inherit;text-decoration:none}
+.w{max-width:1100px;margin:auto;padding:0 22px}
+.mono{font:400 12px "JetBrains Mono",monospace;letter-spacing:1.5px;text-transform:uppercase;color:var(--gris)}
+.grid{background-color:var(--placa);background-image:linear-gradient(var(--pista) 1px,transparent 1px),linear-gradient(90deg,var(--pista) 1px,transparent 1px);background-size:32px 32px}
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Martín Pulcini Reparaciones. Servicio técnico en Mar del Plata especializado en microondas, hornos eléctricos, equipos de audio y reproductores.">
-    <meta name="keywords" content="servicio técnico Mar del Plata, reparación microondas, reparación hornos eléctricos, reparación equipos de audio, reparación parlantes">
-    
-    <meta property="og:title" content="Martín Pulcini Reparaciones">
-    <meta property="og:description" content="Servicio técnico de microondas, hornos eléctricos y equipos de audio en Mar del Plata.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.reparacionesmdp.com.ar">
-    <meta property="og:image" content="https://www.reparacionesmdp.com.ar/imagen/og-image.jpg">
+/* Barra (A) */
+nav{position:sticky;top:0;z-index:5;background:#0b0f0df0;backdrop-filter:blur(6px);border-bottom:1px solid var(--pista)}
+nav .w{display:flex;align-items:center;gap:12px;height:64px}
+nav img{width:38px;height:38px;border-radius:50%}
+nav b{font:900 16px "Red Hat Display"}
+nav .links{margin-left:auto;display:flex;gap:24px;font-size:15px;color:var(--gris)}
+nav .links a:hover{color:var(--texto)}
+nav .wa{border:1px solid var(--verde);color:var(--verde);padding:8px 14px;font:700 13px "JetBrains Mono"}
+nav .wa:hover{background:var(--verde);color:var(--bg)}
 
-    <title>Servicio Técnico Mar del Plata | Martín Pulcini Reparaciones</title>
+/* Hero (A en estructura, C en estética) */
+.hero{border-bottom:1px solid var(--pista)}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;padding:70px 22px 56px}
+h1{font:900 clamp(38px,5vw,62px)/1.02 "Red Hat Display";margin:12px 0 16px}
+h1 span{color:var(--verde)}
+.hero p{color:var(--gris);max-width:520px}
+.senal{display:block;width:100%;max-width:520px;height:56px;margin:14px 0 4px}
+.senal path{fill:none;stroke:var(--verde);stroke-width:2.5}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 22px;font-weight:900}
+.btn.p{background:var(--verde);color:var(--bg)}
+.btn.p .wa-ico{width:22px;height:22px;fill:currentColor;flex:none}
+.btn.s{border:1px solid var(--pista)}
+.btn.s:hover{border-color:var(--verde)}
+.visual{position:relative;justify-self:center}
+.faro{width:300px;height:300px;border-radius:50%;border:2px solid var(--verde);padding:12px;background:var(--bg)}
+.faro img{width:100%;height:100%;border-radius:50%;display:block}
+.visual .chip{position:absolute;background:var(--bg);border:1px solid var(--pista);padding:8px 12px;display:flex;gap:10px;align-items:center;font:700 13px "JetBrains Mono"}
+.visual .c1{left:-70px;top:-6px}.visual .c2{right:-56px;bottom:-6px}
+.led{width:10px;height:10px;border-radius:50%;background:var(--led);box-shadow:0 0 0 4px #b6f35a22;flex:none}
 
-    <link rel="stylesheet" href="estilos.css">
+/* Beneficios (A) con medidas (C) */
+.medidas{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--pista)}
+.medidas div{padding:24px 22px;border-right:1px solid var(--pista)}
+.medidas div:last-child{border-right:0}
+.medidas b{display:block;font:900 26px "Red Hat Display";color:var(--verde);margin-top:4px}
+.medidas span:last-child{color:var(--gris);font-size:15px}
 
-    <style>
-        /* =====================================================
-           VARIABLES GLOBALES Y RESET BÁSICO
-        ===================================================== */
-        :root {
-            --color-principal: #86c232;
-            --color-fondo: #111;
-            --color-tarjeta: #1a1a1a;
-            --transition-base: 0.3s ease;
-        }
+main section{margin-top:76px}
+h2{font:900 34px "Red Hat Display";margin:6px 0 22px}
 
-        html {
-            scroll-behavior: smooth;
-        }
+/* Servicios: tarjetas de A con LED de C */
+.serv{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--pista);border:1px solid var(--pista)}
+.serv div{background:var(--bg);padding:22px}
+.serv .ico{display:flex;justify-content:space-between;align-items:center}
+.serv svg{width:30px;height:30px;stroke:var(--verde);fill:none;stroke-width:1.8}
+.serv h3{font:700 19px "Red Hat Display";margin:14px 0 6px}
+.serv p{color:var(--gris);font-size:15px}
 
-        body.menu-abierto {
-            overflow: hidden; /* Evita el scroll de fondo al abrir el menú */
-        }
+/* Trabajo: foto sin cara + pasos */
+.trabajo{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+.manos{position:relative;border:1px solid var(--pista);padding:10px;background:var(--card)}
+.manos div{aspect-ratio:4/3;background:url(imagen/taller.jpg) 20% 85%/150% auto no-repeat;filter:saturate(.85)}
+.manos span{position:absolute;left:20px;bottom:20px;background:var(--bg);padding:5px 10px}
+.pasos>div{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--pista)}
+.pasos>div:last-child{border:0}
+.pasos .n{font:700 13px "JetBrains Mono";color:var(--verde);padding-top:4px}
+.pasos h3{font:700 20px "Red Hat Display"}
+.pasos p{color:var(--gris);font-size:15px}
 
-        /* =====================================================
-           MENÚ LATERAL
-        ===================================================== */
-        .menu-btn {
-            position: fixed;
-            top: 18px;
-            left: 18px;
-            width: 52px;
-            height: 52px;
-            background: var(--color-tarjeta);
-            border: 2px solid var(--color-principal);
-            border-radius: 10px;
-            color: var(--color-principal);
-            font-size: 27px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            z-index: 2001;
-            box-shadow: 0 0 15px rgba(134, 194, 50, 0.25);
-            transition: var(--transition-base);
-        }
+.venta{margin-top:60px;display:flex;gap:14px;align-items:center;border:1px dashed var(--pista);padding:16px 20px;color:var(--gris)}
+.venta .led{background:var(--ambar);box-shadow:0 0 0 4px #f0b42922}
+.venta a{margin-left:auto;color:var(--verde);font-weight:700}
 
-        .menu-btn:hover {
-            background: var(--color-principal);
-            color: #111;
-            box-shadow: 0 0 25px var(--color-principal);
-        }
+/* Cierre (A) sobre placa (C) */
+.cierre{margin-top:76px;border-top:1px solid var(--pista);border-bottom:1px solid var(--pista)}
+.cierre .w{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:48px 22px;flex-wrap:wrap}
+.cierre h2{margin:0}
+.cierre .tel{display:block;font:700 32px "JetBrains Mono";color:var(--verde)}
+footer .w{padding:26px 22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--gris);font-size:14px}
+footer a{color:var(--verde)}
+.float{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px #0009;z-index:6}
 
-        .menu-lateral {
-            position: fixed;
-            top: 0;
-            left: -310px;
-            width: 290px;
-            height: 100vh;
-            background: var(--color-fondo);
-            border-right: 2px solid var(--color-principal);
-            box-shadow: 5px 0 25px rgba(0, 0, 0, 0.6);
-            z-index: 2000;
-            padding: 85px 20px 25px;
-            transition: left 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-            overflow-y: auto;
-        }
-
-        .menu-lateral.abierto {
-            left: 0;
-        }
-
-        .menu-titulo {
-            color: var(--color-principal);
-            text-align: center;
-            font-size: 21px;
-            font-weight: bold;
-            margin-bottom: 25px;
-            line-height: 1.3;
-        }
-
-        .menu-subtitulo {
-            color: #777;
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin: 20px 5px 8px;
-        }
-
-        .menu-enlace {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            width: 100%;
-            padding: 14px;
-            margin-bottom: 10px;
-            background: #1d1d1d;
-            border: 1px solid #333;
-            border-radius: 8px;
-            color: #fff;
-            text-decoration: none;
-            font-weight: bold;
-            transition: var(--transition-base);
-        }
-
-        .menu-enlace:hover {
-            border-color: var(--color-principal);
-            color: var(--color-principal);
-            transform: translateX(4px);
-            box-shadow: 0 0 12px rgba(134, 194, 50, 0.2);
-        }
-
-        .menu-cerrar {
-            position: absolute;
-            top: 18px;
-            right: 18px;
-            background: transparent;
-            border: none;
-            color: #aaa;
-            font-size: 25px;
-            cursor: pointer;
-            transition: var(--transition-base);
-        }
-
-        .menu-cerrar:hover {
-            color: var(--color-principal);
-        }
-
-        .menu-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.65);
-            z-index: 1999;
-            opacity: 0;
-            pointer-events: none;
-            transition: var(--transition-base);
-        }
-
-        .menu-overlay.activo {
-            opacity: 1;
-            pointer-events: auto;
-        }
-
-        /* =====================================================
-           CONTENIDO PRINCIPAL Y SECCIONES
-        ===================================================== */
-        .bienvenida {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 35px 25px;
-            text-align: center;
-            background: var(--color-tarjeta);
-            border: 2px solid var(--color-principal);
-            border-radius: 14px;
-            box-shadow: 0 0 20px rgba(134, 194, 50, 0.15);
-        }
-
-        .bienvenida h2 {
-            color: var(--color-principal);
-            margin-top: 0;
-            font-size: 30px;
-        }
-
-        .bienvenida p {
-            color: #ccc;
-            line-height: 1.7;
-            max-width: 700px;
-            margin: auto;
-        }
-
-        /* =====================================================
-           SERVICIOS
-        ===================================================== */
-        .servicios-titulo {
-            text-align: center;
-            color: var(--color-principal);
-            margin-top: 45px;
-        }
-
-        .grid-servicios {
-            max-width: 1000px;
-            margin: 25px auto 50px;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 18px;
-            padding: 0 15px;
-        }
-
-        .tarjeta {
-            background: var(--color-tarjeta);
-            border: 1px solid #333;
-            border-left: 4px solid var(--color-principal);
-            border-radius: 10px;
-            padding: 22px;
-            text-align: center;
-            transition: var(--transition-base);
-        }
-
-        .tarjeta:hover {
-            transform: translateY(-4px);
-            border-color: var(--color-principal);
-            box-shadow: 0 0 15px rgba(134, 194, 50, 0.18);
-        }
-
-        .tarjeta h3 {
-            color: #fff;
-            margin-top: 0;
-        }
-
-        .tarjeta p {
-            color: #aaa;
-            font-size: 14px;
-            line-height: 1.5;
-        }
-
-        /* =====================================================
-           EQUIPO EN VENTA
-        ===================================================== */
-        .venta {
-            max-width: 850px;
-            margin: 45px auto;
-            padding: 30px;
-            background: var(--color-tarjeta);
-            border: 2px solid var(--color-principal);
-            border-radius: 12px;
-            text-align: center;
-            box-shadow: 0 0 20px rgba(134, 194, 50, 0.15);
-        }
-
-        .venta h2 {
-            color: var(--color-principal);
-            margin-top: 0;
-        }
-
-        .venta p {
-            color: #ccc;
-            line-height: 1.6;
-        }
-
-        .boton-instagram {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 12px 22px;
-            background: #1d1d1d;
-            border: 2px solid var(--color-principal);
-            border-radius: 7px;
-            color: var(--color-principal);
-            text-decoration: none;
-            font-weight: bold;
-            transition: var(--transition-base);
-        }
-
-        .boton-instagram:hover {
-            background: var(--color-principal);
-            color: #111;
-            box-shadow: 0 0 18px var(--color-principal);
-        }
-
-        /* =====================================================
-           WHATSAPP FLOTANTE
-        ===================================================== */
-        .whatsapp-btn {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            width: 62px;
-            height: 62px;
-            background: #25d366;
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 0 15px #25d366;
-            text-decoration: none;
-            z-index: 1000;
-            transition: var(--transition-base);
-        }
-
-        .whatsapp-btn:hover {
-            transform: scale(1.1);
-            box-shadow: 0 0 28px #25d366;
-        }
-
-        /* =====================================================
-           FOOTER
-        ===================================================== */
-        footer {
-            text-align: center;
-            padding: 30px 20px;
-            margin-top: 60px;
-            border-top: 1px solid #333;
-        }
-
-        footer p {
-            color: #666;
-            font-size: 13px;
-        }
-
-        footer a {
-            color: var(--color-principal);
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        /* =====================================================
-           MEDIA QUERIES (RESPONSIVE)
-        ===================================================== */
-        @media (max-width: 600px) {
-            .menu-btn {
-                width: 48px;
-                height: 48px;
-                font-size: 24px;
-            }
-
-            .bienvenida, .venta {
-                margin: 25px 12px;
-                padding: 25px 18px;
-            }
-
-            .bienvenida h2 {
-                font-size: 24px;
-            }
-        }
-    </style>
+@media(max-width:860px){
+  nav .links{display:none}
+  .hero .w{grid-template-columns:minmax(0,1fr);padding-top:40px;gap:30px}.hero .w>*{min-width:0}
+  .visual{order:-1}.faro{width:180px;height:180px}.visual .chip{display:none}
+  .medidas{grid-template-columns:1fr}.medidas div{border-right:0;border-bottom:1px solid var(--pista)}
+  .serv{grid-template-columns:1fr 1fr}.trabajo{grid-template-columns:1fr}
+}
+</style>
 </head>
-
 <body>
+<nav><div class="w"><img src="imagen/logo.png" alt=""><b>Martín Pulcini Reparaciones</b>
+<div class="links"><a href="#servicios">Servicios</a><a href="#como">Cómo trabajo</a><a href="#contacto">Contacto</a></div>
+<a class="wa" href="https://wa.me/5492234373563">WHATSAPP</a></div></nav>
 
-    <!-- BOTÓN DEL MENÚ -->
-    <button id="abrirMenu" class="menu-btn" aria-label="Abrir menú">☰</button>
+<header class="hero grid"><div class="w">
+  <div><span class="mono">Servicio técnico · Mar del Plata y zona</span>
+    <h1>¿Tu equipo dejó de funcionar? <span>Lo reviso sin cargo.</span></h1>
+    <p>Reparación de microondas, hornos eléctricos, equipos de audio y electrodomésticos. Primero sabés qué tiene, después decidís.</p>
+    <svg class="senal" viewBox="0 0 520 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28H170 l10-22 12 44 12-44 12 44 12-44 12 44 10-22H520"/></svg>
+    <div class="ctas"><a class="btn p" href="https://wa.me/5492234373563?text=Hola%2C%20vi%20la%20web%20y%20quer%C3%ADa%20consultar%20por%20una%20reparaci%C3%B3n."><svg class="wa-ico" viewBox="0 0 448 512" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>Pedir diagnóstico</a><a class="btn s" href="#servicios">Ver qué reparo</a></div></div>
+  <div class="visual">
+    <div class="faro"><img src="imagen/logo.png" alt="Logo del faro de Martín Pulcini Reparaciones"></div>
+    <div class="chip c1"><span class="led"></span>Diagnóstico $0</div>
+    <div class="chip c2"><span class="led"></span>+15 años</div>
+  </div>
+</div></header>
 
-    <!-- FONDO OSCURO DEL MENÚ -->
-    <div id="menuOverlay" class="menu-overlay"></div>
+<div class="medidas">
+  <div><span class="mono">Diagnóstico</span><b>Sin cargo</b><span>Sabés qué tiene antes de reparar.</span></div>
+  <div><span class="mono">Experiencia</span><b>+15 años</b><span>reparando en Mar del Plata.</span></div>
+  <div><span class="mono">Retiro</span><b>A domicilio</b><span>Sin cargo según la zona.</span></div>
+  <div><span class="mono">Garantía</span><b>Con garantía</b><span>sobre la reparación que hago.</span></div>
+</div>
 
-    <!-- MENÚ LATERAL -->
-    <nav id="menuLateral" class="menu-lateral">
-        <button id="cerrarMenu" class="menu-cerrar" aria-label="Cerrar menú">✕</button>
+<main class="w">
+<section id="servicios"><span class="mono">Canales</span><h2>Qué reparo</h2>
+  <div class="serv">
+    <div><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><rect x="6" y="8" width="9" height="8"/><path d="M18 9v.01M18 12v.01"/></svg><span class="led"></span></div><h3>Línea blanca</h3><p>Microondas, hornos eléctricos, heladeras y pequeños electrodomésticos.</p></div>
+    <div><div class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><circle cx="12" cy="6.5" r="1.5"/></svg><span class="led"></span></div><h3>Equipos de audio</h3><p>Parlantes, equipos de música, amplificadores y sintoamplificadores.</p></div>
+    <div><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg><span class="led"></span></div><h3>Reproductores</h3><p>Reproductores de CD y DVD.</p></div>
+    <div><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg><span class="led"></span></div><h3>Diagnóstico</h3><p>Encuentro la causa de la falla antes de reparar.</p></div>
+  </div></section>
 
-        <div class="menu-titulo">
-            Martín Pulcini<br>Reparaciones
-        </div>
+<section id="como" class="trabajo">
+  <div class="manos"><div role="img" aria-label="Manos soldando la placa de un parlante"></div><span class="mono">En el banco de trabajo</span></div>
+  <div><span class="mono">Procedimiento</span><h2>Cómo trabajo</h2>
+    <div class="pasos">
+      <div><span class="n">01</span><div><h3>Me escribís</h3><p>Contame por WhatsApp qué equipo es y qué le pasa.</p></div></div>
+      <div><span class="n">02</span><div><h3>Lo reviso</h3><p>Lo traés o lo retiro. Te digo qué tiene, sin cargo.</p></div></div>
+      <div><span class="n">03</span><div><h3>Vos decidís</h3><p>Con el diagnóstico en la mano, elegís si lo reparamos.</p></div></div>
+    </div></div>
+</section>
 
-        <div class="menu-subtitulo">Navegación</div>
-        <a href="#inicio" class="menu-enlace">🏠 Inicio</a>
-        <a href="#servicios" class="menu-enlace">🔧 Servicios</a>
-        <a href="#venta" class="menu-enlace">🛒 Equipo en venta</a>
+<div class="venta"><span class="led"></span><span>Hay un equipo en venta. Los detalles están en Instagram.</span><a href="https://www.instagram.com/martinpulcini.reparacionesmdp/">Ver →</a></div>
+</main>
 
-        <div class="menu-subtitulo">Contacto</div>
-        <a href="https://www.instagram.com/martinpulcini.serviciotecnico/" target="_blank" rel="noopener noreferrer" class="menu-enlace">📸 Instagram</a>
-        <a href="https://wa.me/5492234373563?text=Hola%20Mart%C3%ADn,%20vi%20tu%20p%C3%A1gina%20web%20y%20quer%C3%ADa%20consultarte%20por%20una%20reparaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="menu-enlace">💬 WhatsApp</a>
-    </nav>
-
-    <!-- HEADER -->
-    <header id="inicio" class="header-contenedor">
-        <div class="logo-sitio">
-            <img src="imagen/logo-faro.png" alt="Martín Pulcini Reparaciones">
-        </div>
-        <h1>Martin Pulcini Reparaciones</h1>
-        <p>
-            Reparamos microondas, hornos eléctricos, equipos de audio y reproductores. 
-            Todas nuestras reparaciones cuentan con garantía. Servicio técnico en Mar del Plata y zona.
-        </p>
-    </header>
-
-    <main>
-        <!-- BIENVENIDA -->
-        <section class="bienvenida">
-            <h2>Servicio Técnico Profesional</h2>
-            <p>
-                ¿Tu equipo dejó de funcionar? En Martín Pulcini Reparaciones diagnosticamos y reparamos equipos electrónicos y electrodomésticos. Trabajamos con experiencia, responsabilidad y garantía en nuestras reparaciones.
-            </p>
-        </section>
-
-        <!-- SERVICIOS -->
-        <h2 id="servicios" class="servicios-titulo">Nuestros Servicios</h2>
-        <div class="grid-servicios">
-            <div class="tarjeta">
-                <h3>🏠 Línea Blanca</h3>
-                <p>Reparación de microondas, hornos eléctricos y pequeños electrodomésticos.</p>
-            </div>
-            <div class="tarjeta">
-                <h3>🔊 Equipos de Audio</h3>
-                <p>Reparación de equipos de música, amplificadores, sintoamplificadores y sistemas de sonido.</p>
-            </div>
-            <div class="tarjeta">
-                <h3>💿 Reproductores</h3>
-                <p>Diagnóstico y reparación de reproductores de CD y DVD.</p>
-            </div>
-            <div class="tarjeta">
-                <h3>⚙️ Diagnóstico</h3>
-                <p>Detectamos la causa de la falla antes de realizar la reparación.</p>
-            </div>
-        </div>
-
-        <!-- EQUIPO EN VENTA -->
-        <section id="venta" class="venta">
-            <h2>🛒 Equipo en venta</h2>
-            <p>Actualmente tenemos un equipo disponible para la venta.</p>
-            <p>📸 Podés ver el equipo y sus detalles en nuestro Instagram.</p>
-            <a href="https://www.instagram.com/martinpulcini.serviciotecnico/" target="_blank" rel="noopener noreferrer" class="boton-instagram">
-                📸 Ver equipo en venta
-            </a>
-        </section>
-    </main>
-
-    <!-- WHATSAPP FLOTANTE -->
-    <a href="https://wa.me/5492234373563?text=Hola%20Mart%C3%ADn,%20vi%20tu%20p%C3%A1gina%20web%20y%20quer%C3%ADa%20consultarte%20por%20una%20reparaci%C3%B3n." class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="32" height="32" fill="#ffffff">
-            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
-        </svg>
-    </a>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Martin Pulcini Reparaciones. Todos los derechos reservados.</p>
-        <a href="privacidad.html">Política de Privacidad</a>
-    </footer>
-
-    <!-- JAVASCRIPT DEL MENÚ MEJORADO -->
-    <script>
-        const abrirMenu = document.getElementById("abrirMenu");
-        const cerrarMenu = document.getElementById("cerrarMenu");
-        const menuLateral = document.getElementById("menuLateral");
-        const menuOverlay = document.getElementById("menuOverlay");
-        const enlacesMenu = document.querySelectorAll(".menu-enlace");
-
-        function abrir() {
-            menuLateral.classList.add("abierto");
-            menuOverlay.classList.add("activo");
-            document.body.classList.add("menu-abierto");
-        }
-
-        function cerrar() {
-            menuLateral.classList.remove("abierto");
-            menuOverlay.classList.remove("activo");
-            document.body.classList.remove("menu-abierto");
-        }
-
-        abrirMenu.addEventListener("click", abrir);
-        cerrarMenu.addEventListener("click", cerrar);
-        menuOverlay.addEventListener("click", cerrar);
-
-        enlacesMenu.forEach(enlace => {
-            enlace.addEventListener("click", cerrar);
-        });
-
-        // Permitir cerrar el menú presionando la tecla Escape
-        document.addEventListener("keydown", (e) => {
-            if (e.key === "Escape") {
-                cerrar();
-            }
-        });
-    </script>
+<section class="cierre grid" id="contacto"><div class="w"><div><span class="mono">Contacto</span><h2>¿Se rompió? Antes de tirarlo, consultame.</h2></div><a href="https://wa.me/5492234373563"><span class="mono">WhatsApp</span><span class="tel">223 437-3563</span></a></div></section>
+<footer><div class="w"><span>© 2026 Martín Pulcini Reparaciones · Mar del Plata</span><span><a href="https://www.instagram.com/martinpulcini.reparacionesmdp/">Instagram</a> · <a href="privacidad.html">Política de privacidad</a></span></div></footer>
+<a class="float" href="https://wa.me/5492234373563" aria-label="WhatsApp"><svg viewBox="0 0 448 512" width="28" height="28" fill="#fff"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zM223.9 438.7c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6z"/></svg></a>
 </body>
 </html>
